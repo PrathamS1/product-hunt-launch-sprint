@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "product-hunt-launch-sprint",
+  "description": "Community marketplace package for the Product Hunt Launch Sprint skill built around the official Product Hunt MCP.",
+  "owner": {
+    "name": "Pratham Singh",
+    "url": "https://github.com/PrathamS1"
+  },
+  "plugins": [
+    {
+      "name": "product-hunt-launch-sprint",
+      "description": "Run live Product Hunt MCP research, ground positioning in your repo or docs, and generate an anti-slop pre-launch & launch-day sprint file.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pratham Singh",
+        "url": "https://github.com/PrathamS1"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/PrathamS1/product-hunt-launch-sprint"
+    }
+  ]
+}
