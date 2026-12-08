@@ -10,6 +10,7 @@ Raw MCP access gives an agent tools, not judgment. This skill guides your agent 
 
 You must have the official hosted Product Hunt Streamable HTTP MCP connected before using this skill:
 
+Product Hunt MCP: `https://www.producthunt.com/mcp/install`
 - **URL:** `https://mcp.producthunt.com/mcp`
 
 | Client          | Quick Setup                                                                                                                                                              |
