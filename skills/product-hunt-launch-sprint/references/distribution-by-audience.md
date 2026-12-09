@@ -23,6 +23,7 @@ Do not hand a 50-follower solo founder a launch-day playbook designed for a 20,0
 
 - **Direct 1-to-1 Warmup Loop:** `25–50` genuine DMs/emails over the pre-launch week to early users, beta testers, featured makers, or indie peers (sharing specific value first - zero upvote begging).
 - **Non-X Communities:** Targeted posts tailored to each community's culture:
+  - **Product Hunt Forums:** Any thread featuring or linking your own product belongs in **`Self-Promotion`** from the start—even when written as "lessons learned" or a build breakdown, posts about your own product in `p/general` routinely get rejected by moderation. Still lead with real insights and open-ended questions, never bare link drops.
   - Reddit (`r/SideProject`, niche craft/design subreddits - lead with problem + live utility, never hard-sell)
   - Indie Hackers / Peerlist Scroll / Hacker News _Show HN_ (only if live, zero-login/instant tryable - never for waitlists)
 - **Active Commenting Inside `00:01–04:00 AM PT`:** Answer every early PH comment thoroughly within `10` minutes and encourage real discussion + outbound website clicks.

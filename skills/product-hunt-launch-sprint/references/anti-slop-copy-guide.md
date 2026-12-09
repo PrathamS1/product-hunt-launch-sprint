@@ -9,7 +9,7 @@ Never output these words, patterns, or tone defaults unless quoting an external 
 - **Empty superlatives & hype:** `"revolutionary"`, `"game-changer"`, `"game-changing"`, `"cutting-edge"`, `"next-generation"`, `"world-class"`, `"best-in-class"`, `"all-in-one powerhouse"`, `"unlock the power of"`, `"supercharge your"`, `"elevate your"`, `"seamless"`, `"reimagine"`, `"delve"`, `"tapestry"`, `"testament"`.
 - **Fake urgency & engagement bait:** `"Run, don't walk"`, `"You won't believe"`, `"Stop scrolling"`, `"Wait till you see"`, `"Here's why everything changes"`, `"Drop a 🔥 below"`, `"Comment LAUNCH and I'll DM you"`.
 - **Artificial X-bro rhythm & emoji spam:** Rocket/fire emojis (`🚀`, `🔥`, `💯`, `✨`, `🧵`) decorating every headline or bullet, or numbered `1/ Here is a thread on how I disrupted X:` hooks when a 4-line observation hits harder.
-- **Unverified claims:** Never invent `"1,000+ users"`, `"#1 tool"`, `"Backed by..."`, `"50% off"`, or `"Save 10 hours a week"` unless explicitly confirmed by code or the founder.
+- **Unverified claims (loud or quiet):** Never invent `"1,000+ users"`, `"#1 tool"`, `"Backed by..."`, `"50% off"`, `"Save 10 hours a week"`, or quiet, plausible-sounding claims like `"users love it"`, `"loved by founders"`, or `"teams save time"` that nobody measured. **Trace every claim to code, notes, or live data—if a sentence cannot be traced back, cut it completely rather than softening it.**
 
 ## 2. What Real Copy Looks Like Instead
 
