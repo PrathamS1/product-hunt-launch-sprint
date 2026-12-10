@@ -18,6 +18,7 @@ Follow this sequence in Phase 3 so every timing recommendation and competitive i
 1. Pick `2–3` recent Top-5 launches that match the founder's profile (e.g., solo maker, design tool, open-source dev tool, bootstrapped web app) using each launch's `launches[0].slug` (not the product slug).
 2. Call `get_launch_day_timeline` with `resolution: "hour"`.
 3. Extract:
+   - Points & comments at **`01:00 AM PT`** (Featured Homepage launches typically receive a `~55–80` pt organic floor in Hour 1, whereas unfeatured launches in the "All" feed sit near `0` pts — use this to verify Featured vs. unfeatured status on live checks)
    - Points & comments at **`04:00 AM PT`** (exact moment Product Hunt ends the randomized homepage display and locks initial rank order)
    - Midday checkpoint (**`12:00 PM PT`**)
    - Midnight close (**`00:00 AM PT` next day**)
@@ -43,6 +44,8 @@ Run these only when Product Hunt MCP OAuth is active:
    - Check `draft` and `resolution` (`new_product` vs. existing product).
 2. If an existing draft exists (`list_my_launches`), call `suggest_launch_days` (`launch_id`) to get PH's 14-day fit ratings:
    - **`busy_day_sitewide`:** Avoid for solo/low-follower launches unless chasing raw enterprise press with strong Day-1 backing.
-   - **`smaller_audience` + `less_competition` + `lighter_category_competition`:** Ideal on weekends (`Sat` / `Sun`) for solo founders aiming for a Top 1–5 Product of the Day badge.
+   - **`recommended` + `peak_traffic` (Tue–Thu):** Do not treat `recommended` as solo-friendly automatically—mid-week peak days routinely stack heavily funded and Big-Tech launches in the Top 10, compressing solo/bootstrapped tools to `#11–#15` or off the Featured Homepage unless backed by strong external distribution.
+   - **`smaller_audience` + `less_competition` + `lighter_category_competition`:** Ideal on weekends (`Sat` / `Sun`) or softer Mondays for solo founders aiming for Featured Homepage placement and a Top 1–5 badge.
    - **Contests:** Note any overlapping contests on candidate days cleanly so the user decides knowingly.
+   - **Editorial Review Lead Time:** Advise submitting the finalized draft (with thumbnail + custom gallery) **`48–72` hours before `00:01 AM PT`**; submitting `< 2–4` hours before midnight PT sharply raises the risk of landing in the unfeatured "All" feed.
 3. Present `2–3` concrete date choices with trade-offs and let the user pick. Never call `update_launch` to commit `launchDate` without explicit confirmation.

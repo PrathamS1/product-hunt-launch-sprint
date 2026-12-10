@@ -26,6 +26,7 @@ Never output these words, patterns, or tone defaults unless quoting an external 
   2. What the visitor can actually do on load right now (`live today`).
   3. Clear pricing model (`Free forever`, `Open-source`, or `Free + optional $X tier`).
 - **Product State (`default` vs. `pre_launch`):** Product Hunt's editorial team routinely excludes passive directories, boilerplates, and **waitlisted products without immediate live access** from Homepage featuring. Only use `default` when visitors can use the product immediately on click; never frame a curated tool as a passive list of startups.
+- **Editorial Featuring Readiness (Landing Page, Gallery, Lead Time):** Getting Featured on the Homepage is the difference between a `~55–80` pt Hour-1 floor and `0` organic homepage discovery. Always recommend: (1) submitting **`48–72` hours before `00:01 AM PT`** so editorial review can slot it, (2) uploading **`3+` custom workflow screenshots** (or a crisp demo video) instead of leaving a single auto-scraped OpenGraph image, and (3) linking a dedicated product landing page (even a clean static/Vercel page) rather than a bare GitHub repo URL alone when possible.
 
 ## 4. Maker First Comment Blueprint (`00:01–00:05 AM PT`)
 

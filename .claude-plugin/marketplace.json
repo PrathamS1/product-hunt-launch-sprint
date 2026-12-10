@@ -10,7 +10,7 @@
     {
       "name": "product-hunt-launch-sprint",
       "description": "Run live Product Hunt MCP research, ground positioning in your repo or docs, and generate an anti-slop pre-launch & launch-day sprint file.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Pratham Singh",
         "url": "https://github.com/PrathamS1"
